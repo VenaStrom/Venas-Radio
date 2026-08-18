@@ -46,3 +46,7 @@ src/prisma/
 .audio-cache/
 .eslintcache
 scripts/.cache/
+
+/android
+/.claude
+/server
