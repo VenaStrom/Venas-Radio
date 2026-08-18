@@ -48,3 +48,5 @@ src/prisma/
 scripts/.cache/
 
 /.claude
+/android
+/server
